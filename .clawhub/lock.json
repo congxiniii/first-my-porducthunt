@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "skills": {
+    "wechat": {
+      "version": "2.1.0",
+      "installedAt": 1780235259191
+    },
+    "self-improving-agent": {
+      "version": "3.0.21",
+      "installedAt": 1780369966836
+    },
+    "humanizer": {
+      "version": "1.0.0",
+      "installedAt": 1780368958762,
+      "registry": "https://clawhub.ai"
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1780370236321
+    },
+    "find-skills-skill": {
+      "version": "1.0.0",
+      "installedAt": 1780370334709
+    },
+    "markdown-to-word": {
+      "version": "0.4.0",
+      "installedAt": 1780370443213
+    },
+    "md-to-pdf-cjk": {
+      "version": "1.0.0",
+      "installedAt": 1780370656938
+    },
+    "seo": {
+      "version": "1.0.3",
+      "installedAt": 1780371464285
+    },
+    "notion": {
+      "version": "1.0.0",
+      "installedAt": 1780371902422
+    },
+    "feishu": {
+      "version": "1.0.5",
+      "installedAt": 1780372498379
+    },
+    "agent-team-orchestration": {
+      "version": "1.0.0",
+      "installedAt": 1780385290770
+    }
+  }
+}
